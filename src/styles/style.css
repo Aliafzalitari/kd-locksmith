@@ -461,6 +461,8 @@ header {
     .Area-sections p {
         color: var(--text-light);
         margin-bottom: 1.5rem;
+        text-align: center;
+        line-height: 1.7;
     }
 
     .sub-areas {
